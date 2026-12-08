@@ -57,9 +57,11 @@ Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Xvzapa&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&rank_icon=github" />
+<div align="center">
+  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xvzapa&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais utilizadas">
+</div>
 
 <br/>
 
