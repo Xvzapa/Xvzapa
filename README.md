@@ -26,7 +26,7 @@
 <br/>
 
 <a href="https://zapa-portfolio.vercel.app">
-<img src="https://img.shields.io/badge/ACESSAR_PORTFÓLIO-0A2540?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1F6FEB" height="52" alt="Acessar portfólio"/>
+<img src="./assets/abrir-portfolio.svg" width="560" alt="Clique para abrir o portfólio"/>
 </a>
 
 <br/><br/>
