@@ -17,16 +17,10 @@
 
 <div align="center">
 
-## PORTFÓLIO · PORTFOLIO
+## Portfólio
 
 <a href="https://zapa-portfolio.vercel.app">
-<img src="./assets/portfolio-animado.svg" width="100%" alt="Portfólio ZAPA - clique para abrir"/>
-</a>
-
-<br/>
-
-<a href="https://zapa-portfolio.vercel.app">
-<img src="./assets/abrir-portfolio.svg" width="560" alt="Clique para abrir o portfólio"/>
+<img src="./assets/portfolio-animado.svg" width="100%" alt="Portfólio ZAPA"/>
 </a>
 
 <br/><br/>
