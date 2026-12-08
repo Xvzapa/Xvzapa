@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=HELLO%2C+I'M+ZAPA;SOFTWARE+DEVELOPMENT;WEB+DESIGN+%26+TECHNOLOGY;CREATIVITY+INTO+REALITY" alt="ZAPA animated introduction"/>
 
@@ -10,6 +10,28 @@
 <a href="https://github.com/Xvzapa"><img src="https://img.shields.io/badge/GitHub-Xvzapa-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="mailto:Felipebadezapa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
 </p>
+
+</div>
+
+---
+
+<div align="center">
+
+## PORTFÓLIO · PORTFOLIO
+
+<a href="https://zapa-portfolio.vercel.app">
+<img src="./assets/portfolio.png" width="100%" alt="Portfólio ZAPA - clique para acessar"/>
+</a>
+
+<br/>
+
+<a href="https://zapa-portfolio.vercel.app">
+<img src="https://img.shields.io/badge/ACESSAR_PORTFÓLIO-0A2540?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1F6FEB" height="52" alt="Acessar portfólio"/>
+</a>
+
+<br/><br/>
+
+<sub>© 2026 ZAPA (Felipe). Todos os direitos reservados.</sub>
 
 </div>
 
@@ -108,7 +130,9 @@ Gosto de unir lógica e criatividade para transformar ideias em projetos funcion
 <img src="https://img.shields.io/badge/GITHUB-Xvzapa-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Perfil GitHub"/>
 </a>
 
-<!-- ADICIONAR PORTFÓLIO QUANDO O LINK ESTIVER DISPONÍVEL -->
+<a href="https://zapa-portfolio.vercel.app">
+<img src="https://img.shields.io/badge/PORTFÓLIO-zapa--portfolio.vercel.app-1F6FEB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
+</a>
 
 <br/><br/>
 
