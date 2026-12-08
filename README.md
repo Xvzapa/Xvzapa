@@ -20,7 +20,7 @@
 ## PORTFÓLIO · PORTFOLIO
 
 <a href="https://zapa-portfolio.vercel.app">
-<img src="./assets/portfolio.png" width="100%" alt="Portfólio ZAPA - clique para acessar"/>
+<img src="./assets/portfolio-animado.svg" width="100%" alt="Portfólio ZAPA - clique para abrir"/>
 </a>
 
 <br/>
