@@ -140,6 +140,14 @@ Gosto de unir lógica e criatividade para transformar ideias em projetos funcion
 
 ## 🇺🇸 ENGLISH
 
+### Portfolio
+
+<a href="https://zapa-portfolio.vercel.app">
+<img src="./assets/portfolio-animado-en.svg" width="100%" alt="ZAPA Portfolio"/>
+</a>
+
+<br/><br/>
+
 ### About me
 
 Hello! I'm Felipe, also known as **ZAPA**, an IT student at the Federal Institute of São Paulo (IFSP).
