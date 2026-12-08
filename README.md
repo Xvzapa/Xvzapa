@@ -35,7 +35,15 @@ Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e
 
 </div>
 
-**Outras ferramentas:** Canva, Vegas, Microsoft Office e aplicações Adobe.
+<div align="center">
+  <img src="https://cdn.simpleicons.org/canva/00C4CC" height="40" alt="Canva"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vegas/1A1A1A" height="40" alt="Vegas"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/microsoftoffice/D83B01" height="40" alt="Microsoft Office"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/adobe/FF0000" height="40" alt="Adobe"/>
+</div>
 
 ## 🚀 Objetivos profissionais
 
