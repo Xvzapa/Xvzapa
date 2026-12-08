@@ -1,107 +1,114 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+eu+sou+ZAPA;Desenvolvimento+de+Sistemas;Web+Design+%7C+Tecnologia+%7C+Criatividade;Transformando+ideias+em+projetos" alt="Apresentação animada de ZAPA" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=HELLO%2C+I'M+ZAPA;SOFTWARE+DEVELOPMENT;WEB+DESIGN+%26+TECHNOLOGY;CREATIVITY+INTO+REALITY" alt="ZAPA animated introduction"/>
 
 # FELIPE • ZAPA
 
-**Desenvolvimento de Sistemas · Web Design · Tecnologia**
+### SOFTWARE DEVELOPMENT · WEB DESIGN · TECHNOLOGY
 
-<a href="https://github.com/Xvzapa">
-  <img src="https://img.shields.io/badge/GitHub-Xvzapa-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-<a href="mailto:Felipebadezapa@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+<p>
+<a href="https://github.com/Xvzapa"><img src="https://img.shields.io/badge/GitHub-Xvzapa-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:Felipebadezapa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+</p>
 
 </div>
 
 ---
 
-# 🇧🇷 SOBRE MIM
+<div align="center">
 
-## 👨‍💻 Quem sou
+## 🇧🇷 PORTUGUÊS
+
+**Tecnologia, criatividade e desenvolvimento.**
+
+</div>
+
+## 👨‍💻 Sobre mim
 
 Olá! Sou Felipe, conhecido como **ZAPA**, estudante de Técnico em Informática no Instituto Federal de São Paulo (IFSP).
 
-Minha jornada na tecnologia começou pela curiosidade despertada pelos jogos e pela vontade de entender como as coisas funcionam. O que começou como interesse se transformou em anos de aprendizado, experimentação e desenvolvimento de projetos.
+Minha trajetória começou com a curiosidade despertada pelos jogos e pela vontade de entender como a tecnologia funciona. Ao longo dos anos, transformei esse interesse em aprendizado, experimentação e desenvolvimento de projetos.
 
-Tenho interesse em diferentes áreas, principalmente desenvolvimento de sistemas, programação, desenvolvimento web, design de interfaces e criação de soluções digitais.
+Estudo tecnologia há aproximadamente 5 a 6 anos e desenvolvimento há cerca de 4 anos. Tenho interesse em programação, desenvolvimento web, criação de interfaces, design e soluções digitais.
 
-Gosto de unir tecnologia e criatividade para transformar ideias em projetos funcionais, modernos e visualmente bem construídos.
+Gosto de unir lógica e criatividade para transformar ideias em projetos funcionais, modernos e bem construídos.
 
 ## 🎓 Formação
 
-- **Instituto Federal de São Paulo (IFSP)** — Técnico em Informática.
+- Técnico em Informática — Instituto Federal de São Paulo (IFSP).
 - Estudos complementares em inglês e tecnologia.
 
-## ⚙️ Tecnologias e desenvolvimento
+## 💻 Tecnologias
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,html,css,js,mysql,git,github,vscode&theme=dark" alt="Tecnologias utilizadas"/>
+<img src="https://skillicons.dev/icons?i=php,html,css,js,mysql,git,github,vscode&theme=dark" alt="Tecnologias de desenvolvimento"/>
 
 </div>
 
-## 🎨 Design e ferramentas criativas
+## 🎨 Design e ferramentas
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=figma,ps,ae&theme=dark" alt="Ferramentas de design"/>
+<img src="https://skillicons.dev/icons?i=figma,ps,ae&theme=dark" alt="Figma, Photoshop e After Effects"/>
 
 <br/><br/>
 
-<img src="https://cdn.simpleicons.org/canva/00C4CC" height="38" alt="Canva"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vegas/1A1A1A" height="38" alt="VEGAS"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/microsoftoffice/D83B01" height="38" alt="Microsoft Office"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/adobe/FF0000" height="38" alt="Adobe"/>
+<img src="https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+<img src="https://img.shields.io/badge/VEGAS-222222?style=for-the-badge&logo=vegas&logoColor=white" alt="VEGAS"/>
+<img src="https://img.shields.io/badge/MICROSOFT_OFFICE-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="Microsoft Office"/>
+<img src="https://img.shields.io/badge/ADOBE-FF0000?style=for-the-badge&logo=adobe&logoColor=white" alt="Adobe"/>
 
 </div>
 
-## 🚀 No que estou trabalhando para evoluir
+## 🚀 Objetivos
 
-- Desenvolvimento de aplicações e sistemas completos.
-- Programação e desenvolvimento web.
-- Criação de interfaces modernas e experiências digitais.
-- Design gráfico, edição e animação.
-- Aprimoramento das minhas habilidades técnicas e criativas.
-- Exploração de novas tecnologias e ferramentas.
+- Desenvolver aplicações e sistemas completos.
+- Aprimorar minhas habilidades em programação.
+- Criar interfaces modernas e experiências digitais.
+- Explorar design gráfico, edição e animação.
+- Aprender novas tecnologias e transformar ideias em projetos reais.
 
 ---
 
-# 📊 ESTATÍSTICAS DO GITHUB
+## 📊 GitHub Analytics
 
 <div align="center">
 
 <table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="./profile/stats.svg" alt="Estatísticas gerais do GitHub" width="100%" height="180"/>
-    </td>
-    <td width="50%" align="center">
-      <img src="./profile/top-langs.svg" alt="Linguagens mais utilizadas" width="100%" height="180"/>
-    </td>
-  </tr>
+<tr>
+<td align="center" width="50%">
+<img src="./profile/stats.svg" width="420" height="180" alt="Estatísticas gerais do GitHub"/>
+</td>
+<td align="center" width="50%">
+<img src="./profile/top-langs.svg" width="420" height="180" alt="Linguagens mais utilizadas"/>
+</td>
+</tr>
 </table>
+
+<br/>
+
+<a href="https://github.com/Xvzapa?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore meus repositórios"/>
+</a>
 
 </div>
 
 ---
 
-# 📬 CONTATO
+## 📬 Contato
 
 <div align="center">
 
 <a href="mailto:Felipebadezapa@gmail.com">
-  <img src="https://img.shields.io/badge/Entre_em_contato-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar email"/>
-</a>
-<a href="https://github.com/Xvzapa">
-  <img src="https://img.shields.io/badge/Conheça_meus_projetos-GitHub-181717?style=for-the-badge&logo=github" alt="Meu GitHub"/>
+<img src="https://img.shields.io/badge/EMAIL-Felipebadezapa%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email de contato"/>
 </a>
 
-<!-- ADICIONAR LINK DO PORTFÓLIO AQUI -->
+<a href="https://github.com/Xvzapa">
+<img src="https://img.shields.io/badge/GITHUB-Xvzapa-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Perfil GitHub"/>
+</a>
+
+<!-- ADICIONAR PORTFÓLIO QUANDO O LINK ESTIVER DISPONÍVEL -->
 
 <br/><br/>
 
@@ -111,87 +118,56 @@ Gosto de unir tecnologia e criatividade para transformar ideias em projetos func
 
 ---
 
-# 🇺🇸 ABOUT ME
+<div align="center">
 
-## 👨‍💻 Who am I?
+## 🇺🇸 ENGLISH
+
+### About me
 
 Hello! I'm Felipe, also known as **ZAPA**, an IT student at the Federal Institute of São Paulo (IFSP).
 
-My journey into technology began with the curiosity sparked by video games and the desire to understand how things work. What started as an interest became years of learning, experimentation, and project development.
+My journey began with curiosity about video games and the desire to understand how technology works. Over the years, that curiosity became a passion for learning, experimenting, and building projects.
 
-I'm interested in different areas, especially software development, programming, web development, interface design, and digital solutions.
+I've been studying technology for approximately 5–6 years and software development for around 4 years. My interests include programming, web development, interface design, and digital solutions.
 
-I enjoy combining technology and creativity to turn ideas into functional, modern, and visually appealing projects.
+I enjoy combining logic and creativity to turn ideas into functional, modern, and well-designed projects.
 
-## 🎓 Education
+### 🎓 Education
 
-- **Federal Institute of São Paulo (IFSP)** — Technical Education in IT.
+- IT Technical Program — Federal Institute of São Paulo (IFSP).
 - Additional studies in English and technology.
 
-## ⚙️ Technologies and development
-
-<div align="center">
+### 💻 Technologies
 
 <img src="https://skillicons.dev/icons?i=php,html,css,js,mysql,git,github,vscode&theme=dark" alt="Development technologies"/>
 
-</div>
-
-## 🎨 Design and creative tools
-
-<div align="center">
+### 🎨 Design tools
 
 <img src="https://skillicons.dev/icons?i=figma,ps,ae&theme=dark" alt="Design tools"/>
 
-<br/><br/>
+### 🚀 Goals
 
-<img src="https://cdn.simpleicons.org/canva/00C4CC" height="38" alt="Canva"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vegas/1A1A1A" height="38" alt="VEGAS"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/microsoftoffice/D83B01" height="38" alt="Microsoft Office"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/adobe/FF0000" height="38" alt="Adobe"/>
-
-</div>
-
-## 🚀 Professional goals
-
-- Develop complete software applications and systems.
-- Improve my programming and web development skills.
+- Build complete software applications.
+- Improve my programming and development skills.
 - Create modern interfaces and digital experiences.
 - Explore graphic design, editing, and animation.
-- Continuously improve my technical and creative abilities.
-- Learn and experiment with new technologies.
+- Keep learning and turning ideas into real projects.
 
-## 📬 Contact
+### 📬 Contact
 
-<div align="center">
-
-<a href="mailto:Felipebadezapa@gmail.com">
-  <img src="https://img.shields.io/badge/Get_in_touch-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact"/>
-</a>
-<a href="https://github.com/Xvzapa">
-  <img src="https://img.shields.io/badge/Explore_my_projects-GitHub-181717?style=for-the-badge&logo=github" alt="GitHub profile"/>
-</a>
-
-<!-- ADD PORTFOLIO LINK HERE -->
-
-<br/><br/>
+<a href="mailto:Felipebadezapa@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+<a href="https://github.com/Xvzapa"><img src="https://img.shields.io/badge/GITHUB-Xvzapa-161B22?style=for-the-badge&logo=github" alt="GitHub"/></a>
 
 *"Turning curiosity into creativity and ideas into reality."*
-
-</div>
 
 ---
 
 ## 🐍 CONTRIBUTION ACTIVITY
 
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xvzapa/Xvzapa/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Xvzapa/Xvzapa/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/Xvzapa/Xvzapa/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%"/>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xvzapa/Xvzapa/output/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Xvzapa/Xvzapa/output/github-contribution-grid-snake.svg"/>
+<img src="https://raw.githubusercontent.com/Xvzapa/Xvzapa/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
 </picture>
 
 </div>
